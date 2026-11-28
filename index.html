@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AERONIQ · Engineered for Aviation</title>
+<meta name="description" content="AERONIQ, an offline aviation utility for Aviation Maintenance Engineers. Free Android app.">
+<meta name="theme-color" content="#1a1d21">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AERONIQ · Engineered for Aviation">
+<meta property="og:description" content="Offline aviation utility for Aviation Maintenance Engineers. Download the free Android app.">
+<meta property="og:image" content="https://sanchit-tech-186.github.io/aeroniq-updates/aeroniq-preview.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:url" content="https://sanchit-tech-186.github.io/aeroniq-updates/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="aeroniq-preview.png">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:#1a1d21;color:#e8eaed;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;min-height:100vh;min-height:100dvh;align-items:center;justify-content:center;padding:24px;text-align:center}
+main{width:100%;max-width:360px}
+.logo{width:72px;height:72px;fill:#f0d078;display:block;margin:0 auto 12px}
+h1{margin:0;font-size:26px;font-weight:500;letter-spacing:.28em;padding-left:.28em;color:#fff}
+.tag{margin:4px 0 22px;font-style:italic;font-size:14px;color:#aab1b8}
+.ver{display:inline-block;border:1px solid #f0d078;color:#f0d078;border-radius:16px;padding:4px 14px;font-size:13px;margin-bottom:18px}
+.btn{display:block;background:#f0d078;color:#1a1d21;text-decoration:none;font-weight:600;letter-spacing:.1em;font-size:15px;border-radius:14px;padding:16px;margin:0 auto 16px}
+.btn:active{transform:scale(.98)}
+.note{font-size:13px;line-height:1.55;color:#8a929a;margin:0 auto}
+.foot{margin-top:34px;font-family:Newsreader,Georgia,"Times New Roman",serif}
+.foot .l1{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#7d848c}
+.foot .l2{font-size:15px;font-style:italic;letter-spacing:.04em;color:#7d848c;margin-top:6px}
+</style>
+</head>
+<body>
+<main>
+<svg class="logo" viewBox="8 6 44 46" role="img" aria-label="AERONIQ logo"><path d="M10 50 L30 8 L50 50 L30 38 Z"/></svg>
+<h1>AERONIQ</h1>
+<p class="tag">Engineered for Aviation.</p>
+<span class="ver" id="ver">Latest version</span>
+<a class="btn" id="dl" href="https://github.com/sanchit-tech-186/aeroniq-updates/releases/latest/download/AERONIQ.apk">DOWNLOAD APK</a>
+<p class="note">Android only. After downloading, open the file. If Android asks, allow "install unknown apps" for your browser.</p>
+<div class="foot"><div class="l1">Offline aviation utility · Free</div><div class="l2">Built for Those Who Keep Aircraft Flying</div></div>
+</main>
+<script>
+fetch('version.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+  if(j&&j.version)document.getElementById('ver').textContent='Version '+j.version;
+}).catch(function(){});
+</script>
+</body>
+</html>
