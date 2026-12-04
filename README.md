@@ -17,6 +17,9 @@ Official page: https://sanchit-tech-186.github.io/aeroniq-updates/
 ## Check your download (optional)
 Each release lists a SHA-256 checksum. To check on Android, use any file-hash app. On a computer: `sha256sum AERONIQ.apk`. It must match the release notes exactly.
 
+## User guide
+How every tool, widget and setting works: [GUIDE.md](GUIDE.md).
+
 ## Privacy
 No accounts, no ads, no tracking. Read [PRIVACY.md](PRIVACY.md).
 
