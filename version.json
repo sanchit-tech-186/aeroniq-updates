@@ -1,1 +1,1 @@
-{"version":"1.16.4","build":"AQ-141226-1164-A","notes":"Abbreviations and ATA chapter names checked and corrected (AAIB, DEU, QNE, EEL and more).","url":"https://sanchit-tech-186.github.io/aeroniq-updates/"}
+{"version":"1.16.5","build":"AQ-151226-1165-A","notes":"Weather now takes a fresh location fix. If none is found the tile says Last known location, and a tap updates it.","url":"https://sanchit-tech-186.github.io/aeroniq-updates/"}
