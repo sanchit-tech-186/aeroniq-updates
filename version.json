@@ -1,1 +1,1 @@
-{"version":"1.16.5","build":"AQ-151226-1165-A","notes":"Weather now takes a fresh location fix. If none is found the tile says Last known location, and a tap updates it.","url":"https://sanchit-tech-186.github.io/aeroniq-updates/"}
+{"version":"1.16.6","build":"AQ-151226-1166-A","notes":"All airports in the weather list. The second slide always shows the nearest airport with its distance, with or without METAR.","url":"https://sanchit-tech-186.github.io/aeroniq-updates/"}
