@@ -1,12 +1,12 @@
 # AERONIQ Privacy Policy
 
-Last updated: 4 December 2026 (applies to AERONIQ 1.14.x)
+Last updated: 24 December 2026 (applies to AERONIQ 1.16.x)
 Contact: sanchitmandlik704@gmail.com
 
 AERONIQ is an offline-first utility for aviation maintenance engineers. It has no accounts, no ads and no analytics, and it does not track you.
 
 ## What stays on your phone
-Your notes, check entries, saved places, settings, scan files and backup files are stored on your phone only. AERONIQ does not upload them anywhere. If you create a backup file, it is saved where you choose and you control it. Uninstalling the app, or clearing its data in Android settings, removes what the app stored.
+Your notes, check entries, saved places, settings, scan files and backup files are stored on your phone only. AERONIQ does not upload them anywhere. If you create a backup file, it is saved where you choose and you control it. Uninstalling the app, or clearing its data in Android settings, removes what the app stored. The automatic backup file (Aero_AUTO.json) is saved on your phone in Documents/AERONIQ/Auto and is never uploaded.
 
 ## What is sent over the internet
 Only features that need live data go online. Nothing is sent to the developer.
@@ -14,8 +14,10 @@ Only features that need live data go online. Nothing is sent to the developer.
 | Feature | Service | What is sent |
 |---|---|---|
 | Weather, forecast, air quality, place search | Open-Meteo (api.open-meteo.com, air-quality-api.open-meteo.com, geocoding-api.open-meteo.com) | Coordinates of your current or chosen place, or the place name you typed |
-| Place name from coordinates | BigDataCloud (api.bigdatacloud.net) | Coordinates |
-| Place search (fallback) | OpenStreetMap Nominatim (nominatim.openstreetmap.org) | The place name you typed |
+| Place name from coordinates (first try) | Android and Google location services on your phone | Coordinates |
+| Place name from coordinates (fallback) | BigDataCloud (api.bigdatacloud.net) | Coordinates |
+| Road distance to the nearest airport | OSRM routing service (router.project-osrm.org) | Coordinates of your location and of the airport |
+| Place search and place name (fallback) | OpenStreetMap Nominatim (nominatim.openstreetmap.org) | The place name you typed, or your coordinates |
 | Airport weather reports (METAR) | Aviation Weather Center (aviationweather.gov) | Airport codes or a map area near your location |
 | Update check | GitHub (raw.githubusercontent.com) | A request for the public version file |
 
