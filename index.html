@@ -45,6 +45,7 @@ h1{margin:0;font-family:Newsreader,Georgia,serif;font-size:28px;font-weight:500;
 <p class="tag">Engineered for Aviation.</p>
 <span class="ver" id="ver">Latest version</span>
 <a class="btn" id="dl" href="https://github.com/sanchit-tech-186/aeroniq-updates/releases/latest/download/AERONIQ.apk">DOWNLOAD APK</a>
+<p class="note" id="autoNote" hidden style="margin:-4px auto 16px"></p>
 <div class="row2"><a class="btn s" href="guide.html">USER GUIDE</a><a class="btn s" href="https://github.com/sanchit-tech-186/aeroniq-updates" target="_blank" rel="noopener">REPO</a></div>
 <a class="pdf" href="AERONIQ_User_Guide.pdf">or download the guide as PDF</a>
 <p class="note">Android only. After downloading, open the file. If Android asks, allow "install unknown apps" for your browser.</p>
@@ -54,6 +55,15 @@ h1{margin:0;font-family:Newsreader,Georgia,serif;font-size:28px;font-weight:500;
 fetch('version.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
   if(j&&j.version)document.getElementById('ver').textContent='Version '+j.version;
 }).catch(function(){});
+</script>
+<script>
+(function(){try{
+ if(!/[?&]auto=1(&|$)/.test(location.search))return;
+ var d=document.getElementById('dl'),n=document.getElementById('autoNote');
+ if(!d||!n)return;
+ n.hidden=false;n.textContent='Starting download… if it does not start, tap DOWNLOAD APK.';
+ setTimeout(function(){location.href=d.href},900);
+}catch(e){}})();
 </script>
 </body>
 </html>
