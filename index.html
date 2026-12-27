@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>try{if(/[?&]auto=1(&|$)/.test(location.search))location.href='https://github.com/sanchit-tech-186/aeroniq-updates/releases/latest/download/AERONIQ.apk'}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AERONIQ · Engineered for Aviation</title>
@@ -62,7 +63,6 @@ fetch('version.json',{cache:'no-store'}).then(function(r){return r.json()}).then
  var d=document.getElementById('dl'),n=document.getElementById('autoNote');
  if(!d||!n)return;
  n.hidden=false;n.textContent='Starting download… if it does not start, tap DOWNLOAD APK.';
- setTimeout(function(){location.href=d.href},900);
 }catch(e){}})();
 </script>
 </body>
